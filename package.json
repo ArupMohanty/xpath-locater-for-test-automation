@@ -1,0 +1,14 @@
+{
+  "name": "locator-generator-tool",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "app": "pnpm --filter app start",
+    "server": "pnpm --filter server dev",
+    "dev": "concurrently \"pnpm:app\" \"pnpm:server\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "typescript": "^5.0.0"
+  }
+}

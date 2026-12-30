@@ -1,0 +1,58 @@
+/* packages/app/src/index.css */
+
+/* ... (keep all existing code from :root to .app-header h1) ... */
+
+/* --- Add a new, generic button style --- */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-header-text);
+  background-color: #4a4e57;
+  border: 1px solid #5f636b;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.button:hover {
+  background-color: #5f636b;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* --- Source Loader (New) --- */
+/* ... (keep existing styles) ... */
+
+/* REMOVE this rule, as it will be replaced by the .button class */
+/*
+.source-form button {
+  padding: 0 1.5rem;
+  height: 50px;
+}
+*/
+
+/* ... (keep existing styles for .mode-controls) ... */
+
+/* --- URL Form --- */
+.url-form {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-left: auto;
+  align-items: center; /* Add this for vertical alignment */
+}
+
+/* ... (keep existing styles for .url-form input) ... */
+
+/* You would then update your App.tsx to use className="button" on your <button> elements */
+/* Example: <button type="submit" className="button">Load via Proxy</button> */
+
+/* ... (keep all other styles from .viewer-container to the end) ... */
